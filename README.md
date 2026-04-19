@@ -142,6 +142,39 @@ openclaw skill list | grep medical-scale
 
 ---
 
+## 📦 发布指南
+
+### 发布到 ClawHub（手动）
+
+目前 ClawHub 不支持 CLI 直接发布，需要手动操作：
+
+1. **访问 ClawHub 官网**
+   - 打开 https://clawhub.ai
+   - 登录你的 GitHub 账号
+
+2. **创建技能包**
+   ```bash
+   # 打包技能目录
+   cd ~/.openclaw/workspace/skills/
+   tar -czf medical-scale-research.tar.gz medical-scale-research/
+   ```
+
+3. **上传技能**
+   - 进入 "Submit Skill" 页面
+   - 填写技能信息：
+     - 名称：医学量表检索技能
+     - 描述：自动检索医学量表信息，生成标准化研究报告
+     - 分类：Healthcare / Research Tools
+     - 标签：medical, scale, CDISC, feishu, clinical-trials
+   - 上传 `medical-scale-research.tar.gz`
+   - 提交审核
+
+4. **等待审核**
+   - ClawHub 团队会在 1-3 个工作日内审核
+   - 审核通过后会出现在技能市场
+
+---
+
 ## 🔧 配置说明
 
 ### 文件保存路径
